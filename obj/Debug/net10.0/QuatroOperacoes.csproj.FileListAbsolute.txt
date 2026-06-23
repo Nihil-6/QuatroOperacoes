@@ -1,0 +1,15 @@
+/run/media/dxavierNihil/EBBD-F04B/ETEC/Programacao/QuatroOperacoes/bin/Debug/net10.0/QuatroOperacoes
+/run/media/dxavierNihil/EBBD-F04B/ETEC/Programacao/QuatroOperacoes/bin/Debug/net10.0/QuatroOperacoes.deps.json
+/run/media/dxavierNihil/EBBD-F04B/ETEC/Programacao/QuatroOperacoes/bin/Debug/net10.0/QuatroOperacoes.runtimeconfig.json
+/run/media/dxavierNihil/EBBD-F04B/ETEC/Programacao/QuatroOperacoes/bin/Debug/net10.0/QuatroOperacoes.dll
+/run/media/dxavierNihil/EBBD-F04B/ETEC/Programacao/QuatroOperacoes/bin/Debug/net10.0/QuatroOperacoes.pdb
+/run/media/dxavierNihil/EBBD-F04B/ETEC/Programacao/QuatroOperacoes/obj/Debug/net10.0/QuatroOperacoes.GeneratedMSBuildEditorConfig.editorconfig
+/run/media/dxavierNihil/EBBD-F04B/ETEC/Programacao/QuatroOperacoes/obj/Debug/net10.0/QuatroOperacoes.AssemblyInfoInputs.cache
+/run/media/dxavierNihil/EBBD-F04B/ETEC/Programacao/QuatroOperacoes/obj/Debug/net10.0/QuatroOperacoes.AssemblyInfo.cs
+/run/media/dxavierNihil/EBBD-F04B/ETEC/Programacao/QuatroOperacoes/obj/Debug/net10.0/QuatroOperacoes.csproj.CoreCompileInputs.cache
+/run/media/dxavierNihil/EBBD-F04B/ETEC/Programacao/QuatroOperacoes/obj/Debug/net10.0/QuatroOperacoes.sourcelink.json
+/run/media/dxavierNihil/EBBD-F04B/ETEC/Programacao/QuatroOperacoes/obj/Debug/net10.0/QuatroOperacoes.dll
+/run/media/dxavierNihil/EBBD-F04B/ETEC/Programacao/QuatroOperacoes/obj/Debug/net10.0/refint/QuatroOperacoes.dll
+/run/media/dxavierNihil/EBBD-F04B/ETEC/Programacao/QuatroOperacoes/obj/Debug/net10.0/QuatroOperacoes.pdb
+/run/media/dxavierNihil/EBBD-F04B/ETEC/Programacao/QuatroOperacoes/obj/Debug/net10.0/QuatroOperacoes.genruntimeconfig.cache
+/run/media/dxavierNihil/EBBD-F04B/ETEC/Programacao/QuatroOperacoes/obj/Debug/net10.0/ref/QuatroOperacoes.dll

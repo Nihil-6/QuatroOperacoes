@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "QuatroOperacoes/1.0.0": {
+        "runtime": {
+          "QuatroOperacoes.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "QuatroOperacoes/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
